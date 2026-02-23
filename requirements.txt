@@ -1,0 +1,11 @@
+langchain
+openai
+tiktoken
+rapidocr-onnxruntime
+langchain-community
+langchain-openai
+faiss-cpu
+msoffcrypto-tool
+unstructured
+openpyxl
+pandas
