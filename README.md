@@ -102,6 +102,4 @@ Edit `config.py` to customize:
 
 This project was converted from a Jupyter notebook to a modular Python application for better maintainability and production deployment.
 
-## License
 
-[Add your license information here]
